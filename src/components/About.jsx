@@ -36,7 +36,7 @@ export default function About() {
             <div className="mt-8 flex items-center gap-4">
               {/* GitHub */}
               <a
-                href="#"
+                href="https://github.com/zainabimran-cs"
                 aria-label="GitHub"
                 className="grid h-12 w-12 place-items-center rounded-xl border-2 border-fuchsia-500 transition duration-300 hover:-translate-y-1 hover:bg-fuchsia-500/10"
               >
@@ -51,7 +51,7 @@ export default function About() {
 
               {/* LinkedIn */}
               <a
-                href="#"
+                href="https://www.linkedin.com/in/zainab-imran-cs/"
                 aria-label="LinkedIn"
                 className="grid h-12 w-12 place-items-center rounded-xl border-2 border-fuchsia-500 transition duration-300 hover:-translate-y-1 hover:bg-fuchsia-500/10"
               >
