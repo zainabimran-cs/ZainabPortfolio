@@ -82,10 +82,10 @@ export default function Contact() {
 
           {/* Right Side - Contact Form */}
           <form
-            action="https://formsubmit.co/imranzainab20052@gmail.com"
-            method="POST"
-            className="flex min-w-0 flex-col gap-5 rounded-2xl border border-pink-300/30 bg-linear-to-br from-pink-500/20 via-purple-500/20 to-fuchsia-500/30 p-5 sm:p-8"
-          >
+  action="https://formsubmit.co/bb208de5f09efadb963f53edb8219b28"
+  method="POST"
+  className="flex min-w-0 flex-col gap-5 rounded-2xl border border-pink-300/30 bg-linear-to-br from-pink-500/20 via-purple-500/20 to-fuchsia-500/30 p-5 sm:p-8"
+>
             <input
               type="hidden"
               name="_subject"
