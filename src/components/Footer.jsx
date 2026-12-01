@@ -2,19 +2,23 @@ import { ArrowUp } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-black px-5 py-6 text-zinc-500">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 sm:flex-row lg:px-16">
-        <p className="text-center text-xs sm:text-sm">
+    <footer className="bg-black px-6 py-6 text-zinc-500 sm:py-7">
+      <div className="mx-auto flex max-w-6xl flex-row items-center justify-between gap-3 lg:px-16">
+        <p className="text-left text-xs leading-6 sm:text-sm">
           © 2026 Zainab Imran. Built with React.
         </p>
 
-        <a
-          href="#home"
+        <button
+          onClick={() =>
+            document.getElementById("home")?.scrollIntoView({
+              behavior: "smooth",
+            })
+          }
           aria-label="Back to top"
-          className="flex h-9 w-9 items-center justify-center rounded-lg border border-zinc-800 text-zinc-400"
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-zinc-800 text-zinc-400 transition-colors hover:text-white"
         >
           <ArrowUp size={18} />
-        </a>
+        </button>
       </div>
     </footer>
   );
