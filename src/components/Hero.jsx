@@ -47,7 +47,7 @@ export default function Hero() {
           {/* right: intro */}
           <p className="text-base leading-7 text-zinc-300 lg:col-span-5 lg:pt-1 lg:text-lg">
             Hello, I'm Zainab, a{" "}
-            <span className="font-medium text-white">MERN Stack Developer</span>{" "}
+            <span className="font-medium text-white">Full Stack Developer</span>{" "}
             and final-year BS Computer Science student at the University of
             Education, building web apps with React, Next.js and Node.js.
           </p>
