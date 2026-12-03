@@ -16,7 +16,7 @@ export default function App() {
       <main>
         <Hero />
         <About />
-        <Quote
+        {/* <Quote
           heading={
             <>
               Stay <i>Hungry</i>, Stay <i>Foolish.</i>
@@ -24,7 +24,7 @@ export default function App() {
           }
           author="Steve Jobs"
           description="Curiosity keeps me moving forward. Every project, challenge, and new tool brings an opportunity to learn something new."
-        />
+        /> */}
         <Skills />
         <Journey />
         <Projects />
